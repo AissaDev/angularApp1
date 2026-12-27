@@ -25,3 +25,9 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+
+## Project discovery
+
+FirstAngular is a starter application generated with Angular CLI 7.3.9. It is a small Angular frontend project for learning and experimenting with Angular components, directives, pipes, services, routing and the standard development, build and test workflow. It should be considered an Angular learning project, not a production-ready application framework.
+
+<!-- search-discovery-summary -->
